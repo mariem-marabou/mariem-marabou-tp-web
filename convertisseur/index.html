@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertisseur d'unités</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Convertisseur d'unités</h1>
+    </header>
+
+    <main>
+        <label for="categorie">Catégorie :</label>
+        <select id="categorie">
+            <option value="longueur">Longueur</option>
+            <option value="masse">Masse</option>
+            <option value="temperature">Température</option>
+        </select>
+
+        <label for="valeur">Valeur à convertir :</label>
+        <input type="number" id="valeur" step="any"
+               placeholder="Entrez une valeur">
+
+        <label for="depart">Unité de départ :</label>
+        <select id="depart"></select>
+
+        <button id="inverser">⇄ Inverser les unités</button>
+
+        <label for="arrivee">Unité d'arrivée :</label>
+        <select id="arrivee"></select>
+
+        <h2>Résultat</h2>
+        <p id="resultat" role="status"></p>
+    </main>
+
+    <footer>
+        <p>Mariem Marabou - 2026</p>
+    </footer>
+
+</body>
+</html>

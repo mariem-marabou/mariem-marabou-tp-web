@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header id="accueil">
+        <img src="images/photo.jpg" alt="Ma photo">
+        <h1>Mariem Marabou</h1>
+        <p>Étudiante en Business Computing - BIS</p>
+    </header>
+
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#formation">Formation</a>
+        <a href="#experience">Expériences</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+        <button id="mode">Mode sombre</button>
+
+        <section id="formation">
+            <h2>Formation</h2>
+            <p>2025 - Présent : Licence en Business Computing à l'ESEN</p>
+            <p>2025 : Baccalauréat en économie et gestion</p>
+        </section>
+
+        <section id="experience">
+            <h2>Expériences</h2>
+            <p>Membre du département média d'ESEN Ambassadors.</p>
+        </section>
+
+        <section id="competences">
+            <h2>Compétences</h2>
+            <ul>
+                <li>HTML et CSS</li>
+                <li>JavaScript</li>
+                <li>SQL</li>
+                <li>Montage vidéo avec CapCut</li>
+            </ul>
+            <p>Certification SQL - DataCamp</p>
+        </section>
+
+        <section id="projets">
+            <h2>Mes projets</h2>
+            <ul>
+                <li>Maison Argile : site web de poterie</li>
+                <li>BeautyBook : projet de conception UML</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <form id="formulaire">
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" required>
+
+                <label for="email">Email :</label>
+                <input type="email" id="email" required>
+
+                <label for="message">Message :</label>
+                <textarea id="message" required></textarea>
+
+                <button type="submit">Envoyer</button>
+                <p id="confirmation" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Mariem Marabou - 2026</p>
+        <button id="retour">Retour en haut</button>
+    </footer>
+
+</body>
+</html>

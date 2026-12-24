@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Ma To-Do List</h1>
+        <p>Organisez vos tâches quotidiennes</p>
+    </header>
+
+    <main>
+        <form id="formulaire">
+            <label for="tache">Nouvelle tâche :</label>
+            <input type="text" id="tache" placeholder="Écrire une tâche..." required>
+            <button type="submit">Ajouter</button>
+        </form>
+
+        <ul id="liste"></ul>
+
+        <p id="compteur" role="status">0 tâche restante</p>
+    </main>
+
+    <footer>
+        <p>Mariem Marabou - 2026</p>
+    </footer>
+
+</body>
+</html>

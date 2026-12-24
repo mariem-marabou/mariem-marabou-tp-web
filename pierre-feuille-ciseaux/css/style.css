@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff1e5;
+    color: #333;
+    text-align: center;
+}
+
+header {
+    background-color: #a65330;
+    color: white;
+    padding: 25px;
+}
+
+main {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.scores {
+    display: flex;
+    justify-content: space-around;
+    background-color: #fff1e5;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.choix {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+button {
+    background-color: #a65330;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #864225;
+}
+
+#resultat {
+    color: #a65330;
+    margin: 25px 0;
+}
+
+#rejouer {
+    background-color: #555;
+}
+
+footer {
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    main {
+        margin: 15px;
+    }
+
+    .choix {
+        flex-direction: column;
+    }
+}

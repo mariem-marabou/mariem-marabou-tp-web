@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Bella Italia</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header id="accueil">
+        <h1>La Bella Italia</h1>
+        <p>Découvrez les saveurs de l'Italie</p>
+    </header>
+
+    <nav>
+        <button id="hamburger" aria-controls="menu" aria-expanded="false">
+            ☰ Menu
+        </button>
+
+        <ul id="menu">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#carte">Notre carte</a></li>
+            <li><a href="#apropos">À propos</a></li>
+            <li><a href="#reservation">Réservation</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="carte">
+            <h2>Notre carte</h2>
+
+            <div class="plats">
+                <article>
+                    <img src="images/pizza.jpg" alt="Pizza Margherita">
+                    <h3>Pizza Margherita</h3>
+                    <p>25 DT</p>
+                </article>
+
+                <article>
+                    <img src="images/pasta.jpg" alt="Pâtes italiennes">
+                    <h3>Pâtes italiennes</h3>
+                    <p>22 DT</p>
+                </article>
+
+                <article>
+                    <img src="images/tiramisu.jpg" alt="Tiramisu">
+                    <h3>Tiramisu</h3>
+                    <p>12 DT</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="apropos">
+            <h2>À propos de nous</h2>
+            <p>La Bella Italia est un restaurant qui propose
+                des spécialités italiennes dans une ambiance
+                chaleureuse et conviviale.</p>
+        </section>
+
+        <section id="reservation">
+            <h2>Réserver une table</h2>
+
+            <form id="formulaire" novalidate>
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" required>
+
+                <label for="date">Date :</label>
+                <input type="date" id="date" required>
+
+                <label for="personnes">Nombre de personnes :</label>
+                <input type="number" id="personnes" min="1" required>
+
+                <button type="submit">Réserver</button>
+                <p id="confirmation" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>La Bella Italia - Tunis</p>
+        <p>Horaires : Tous les jours de 12h à 23h</p>
+        <p>Email : labellaitalia@example.com</p>
+    </footer>
+
+</body>
+</html>
